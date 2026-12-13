@@ -2,10 +2,10 @@
 
 ## Development
 
-### Convert svg to png
+### Generate og-image.jpg from svg
 
 ```bash
-sudo inkscape --export-filename=output.png --export-width=1200 --export-height=630 og-image.svg
+make og-image
 ```
 
 ## Credits
